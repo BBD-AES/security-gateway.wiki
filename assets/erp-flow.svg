@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="494" viewBox="0 0 896 494" role="img">
+<title>Gateway 요청 처리 구조</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#526780"/></marker></defs>
+<rect x="1" y="1" width="894" height="492" rx="12" fill="#f6f8fc" stroke="#d6e0eb"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" fill="#19324d">
+<text x="28" y="42" font-size="23" font-weight="700">Gateway 요청 처리 구조</text>
+<text x="28" y="84" font-size="17" font-weight="700">01. 웹 로그인과 세션</text>
+<rect x="28" y="103" width="185" height="64" rx="9" fill="#edf5ff" stroke="#b9d5f4"/>
+<text x="120" y="129" text-anchor="middle" font-size="15" font-weight="700">브라우저</text>
+<text x="120" y="149" text-anchor="middle" font-size="11" fill="#526780">세션 쿠키</text>
+<path d="M218 135h21" stroke="#526780" marker-end="url(#arrow)"/>
+<rect x="245" y="103" width="185" height="64" rx="9" fill="#edf5ff" stroke="#b9d5f4"/>
+<text x="337" y="129" text-anchor="middle" font-size="15" font-weight="700">Gateway</text>
+<text x="337" y="149" text-anchor="middle" font-size="11" fill="#526780">OIDC 로그인과 서버 세션</text>
+<path d="M435 135h21" stroke="#526780" marker-end="url(#arrow)"/>
+<rect x="462" y="103" width="185" height="64" rx="9" fill="#edf5ff" stroke="#b9d5f4"/>
+<text x="554" y="129" text-anchor="middle" font-size="15" font-weight="700">Keycloak</text>
+<text x="554" y="149" text-anchor="middle" font-size="11" fill="#526780">인가 코드 교환과 토큰 발급</text>
+<path d="M652 135h21" stroke="#526780" marker-end="url(#arrow)"/>
+<rect x="679" y="103" width="185" height="64" rx="9" fill="#edf5ff" stroke="#b9d5f4"/>
+<text x="771" y="129" text-anchor="middle" font-size="15" font-weight="700">업무 서비스</text>
+<text x="771" y="149" text-anchor="middle" font-size="11" fill="#526780">TokenRelay로 토큰 전달</text>
+<text x="28" y="217" font-size="17" font-weight="700">02. 모바일 API</text>
+<rect x="28" y="236" width="185" height="64" rx="9" fill="#fff6f2" stroke="#efc4b6"/>
+<text x="120" y="262" text-anchor="middle" font-size="15" font-weight="700">모바일 앱</text>
+<text x="120" y="282" text-anchor="middle" font-size="11" fill="#526780">Bearer JWT</text>
+<path d="M218 268h21" stroke="#526780" marker-end="url(#arrow)"/>
+<rect x="245" y="236" width="185" height="64" rx="9" fill="#fff6f2" stroke="#efc4b6"/>
+<text x="337" y="262" text-anchor="middle" font-size="15" font-weight="700">Gateway</text>
+<text x="337" y="282" text-anchor="middle" font-size="11" fill="#526780">JWT 검증</text>
+<path d="M435 268h21" stroke="#526780" marker-end="url(#arrow)"/>
+<rect x="462" y="236" width="185" height="64" rx="9" fill="#fff6f2" stroke="#efc4b6"/>
+<text x="554" y="262" text-anchor="middle" font-size="15" font-weight="700">Redis 세션 정책</text>
+<text x="554" y="282" text-anchor="middle" font-size="11" fill="#526780">Lua로 sub와 sid 검사</text>
+<path d="M652 268h21" stroke="#526780" marker-end="url(#arrow)"/>
+<rect x="679" y="236" width="185" height="64" rx="9" fill="#fff6f2" stroke="#efc4b6"/>
+<text x="771" y="262" text-anchor="middle" font-size="15" font-weight="700">업무 서비스</text>
+<text x="771" y="282" text-anchor="middle" font-size="11" fill="#526780">인증된 요청 라우팅</text>
+<text x="28" y="350" font-size="17" font-weight="700">03. 계정 프로비저닝</text>
+<rect x="28" y="369" width="185" height="64" rx="9" fill="#edfaf2" stroke="#a8d6bc"/>
+<text x="120" y="395" text-anchor="middle" font-size="15" font-weight="700">외부 인사 시스템</text>
+<text x="120" y="415" text-anchor="middle" font-size="11" fill="#526780">SCIM 요청과 Bearer JWT</text>
+<path d="M218 401h21" stroke="#526780" marker-end="url(#arrow)"/>
+<rect x="245" y="369" width="185" height="64" rx="9" fill="#edfaf2" stroke="#a8d6bc"/>
+<text x="337" y="395" text-anchor="middle" font-size="15" font-weight="700">Gateway SCIM 체인</text>
+<text x="337" y="415" text-anchor="middle" font-size="11" fill="#526780">JWT 및 호출 클라이언트 확인</text>
+<path d="M435 401h21" stroke="#526780" marker-end="url(#arrow)"/>
+<rect x="462" y="369" width="185" height="64" rx="9" fill="#edfaf2" stroke="#a8d6bc"/>
+<text x="554" y="395" text-anchor="middle" font-size="15" font-weight="700">User Service</text>
+<text x="554" y="415" text-anchor="middle" font-size="11" fill="#526780">SCIM 사용자 처리</text>
+<path d="M652 401h21" stroke="#526780" marker-end="url(#arrow)"/>
+<rect x="679" y="369" width="185" height="64" rx="9" fill="#edfaf2" stroke="#a8d6bc"/>
+<text x="771" y="395" text-anchor="middle" font-size="15" font-weight="700">User DB</text>
+<text x="771" y="415" text-anchor="middle" font-size="11" fill="#526780">ERP 계정 상태 갱신</text>
+</g></svg>
