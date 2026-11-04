@@ -2,11 +2,11 @@
 
 # Gateway 핵심 구현
 
-[![문서 홈](https://raw.githubusercontent.com/wiki/BBD-AES/security-gateway/assets/home.svg)](https://github.com/BBD-AES/security-gateway/wiki/Home) [![아키텍처](https://raw.githubusercontent.com/wiki/BBD-AES/security-gateway/assets/architecture.svg)](https://github.com/BBD-AES/security-gateway/wiki/Architecture) ![핵심 구현](https://raw.githubusercontent.com/wiki/BBD-AES/security-gateway/assets/core-selected.svg)
+[![문서 홈](https://raw.githubusercontent.com/wiki/BBD-AES/security-gateway/assets/home.svg)](https://github.com/BBD-AES/security-gateway/wiki/Home) [![API 명세](https://raw.githubusercontent.com/wiki/BBD-AES/security-gateway/assets/api.svg)](https://github.com/BBD-AES/security-gateway/wiki/API) [![아키텍처](https://raw.githubusercontent.com/wiki/BBD-AES/security-gateway/assets/architecture.svg)](https://github.com/BBD-AES/security-gateway/wiki/Architecture) ![핵심 구현](https://raw.githubusercontent.com/wiki/BBD-AES/security-gateway/assets/core-selected.svg)
 
 <br>
 
-![요청 처리 흐름](https://raw.githubusercontent.com/wiki/BBD-AES/security-gateway/assets/erp-flow.svg)
+![요청 처리 흐름](https://raw.githubusercontent.com/wiki/BBD-AES/security-gateway/assets/request-sequence.svg)
 
 <br>
 

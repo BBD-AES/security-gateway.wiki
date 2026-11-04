@@ -2,7 +2,7 @@
 
 # Gateway 아키텍처
 
-[![문서 홈](https://raw.githubusercontent.com/wiki/BBD-AES/security-gateway/assets/home.svg)](https://github.com/BBD-AES/security-gateway/wiki/Home) ![아키텍처](https://raw.githubusercontent.com/wiki/BBD-AES/security-gateway/assets/architecture-selected.svg) [![핵심 구현](https://raw.githubusercontent.com/wiki/BBD-AES/security-gateway/assets/core.svg)](https://github.com/BBD-AES/security-gateway/wiki/Core-Implementation)
+[![문서 홈](https://raw.githubusercontent.com/wiki/BBD-AES/security-gateway/assets/home.svg)](https://github.com/BBD-AES/security-gateway/wiki/Home) [![API 명세](https://raw.githubusercontent.com/wiki/BBD-AES/security-gateway/assets/api.svg)](https://github.com/BBD-AES/security-gateway/wiki/API) ![아키텍처](https://raw.githubusercontent.com/wiki/BBD-AES/security-gateway/assets/architecture-selected.svg) [![핵심 구현](https://raw.githubusercontent.com/wiki/BBD-AES/security-gateway/assets/core.svg)](https://github.com/BBD-AES/security-gateway/wiki/Core-Implementation)
 
 <br>
 
@@ -10,7 +10,7 @@
 
 <br>
 
-![Gateway의 세 가지 처리 경로](https://raw.githubusercontent.com/wiki/BBD-AES/security-gateway/assets/erp-flow.svg)
+![Gateway의 세 가지 처리 경로](https://raw.githubusercontent.com/wiki/BBD-AES/security-gateway/assets/request-sequence.svg)
 
 웹 세션, 모바일 JWT, 외부 인사 시스템의 SCIM 요청을 각각 별도 보안 체인으로 처리합니다.
 
